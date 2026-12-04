@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0415-add-strings](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/0415-add-strings) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2351-first-letter-to-appear-twice](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/2351-first-letter-to-appear-twice) |
+| [3884-first-matching-character-from-both-ends](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/3884-first-matching-character-from-both-ends) |
 ## Trie
 |  |
 | ------- |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0977-squares-of-a-sorted-array](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/0977-squares-of-a-sorted-array) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/1346-check-if-n-and-its-double-exist) |
 | [2396-strictly-palindromic-number](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/2396-strictly-palindromic-number) |
+| [3884-first-matching-character-from-both-ends](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/3884-first-matching-character-from-both-ends) |
 ## Math
 |  |
 | ------- |

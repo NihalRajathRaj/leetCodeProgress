@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0136-single-number](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/0136-single-number) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/0169-majority-element) |
 | [0213-house-robber-ii](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/0213-house-robber-ii) |
 | [0217-contains-duplicate](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/0217-contains-duplicate) |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/0141-linked-list-cycle) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0202-happy-number](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/0234-palindrome-linked-list) |
 | [0287-find-the-duplicate-number](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/0287-find-the-duplicate-number) |
@@ -84,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0035-search-insert-position](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/0069-sqrtx) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/0287-find-the-duplicate-number) |

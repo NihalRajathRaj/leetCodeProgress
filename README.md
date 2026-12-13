@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1470-shuffle-the-array](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/1470-shuffle-the-array) |
+| [1672-richest-customer-wealth](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/1672-richest-customer-wealth) |
 | [1929-concatenation-of-array](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/1929-concatenation-of-array) |
 ## String
 |  |
@@ -277,4 +278,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0572-subtree-of-another-tree](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/0572-subtree-of-another-tree) |
+## Matrix
+|  |
+| ------- |
+| [1672-richest-customer-wealth](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/1672-richest-customer-wealth) |
 <!---LeetCode Topics End-->

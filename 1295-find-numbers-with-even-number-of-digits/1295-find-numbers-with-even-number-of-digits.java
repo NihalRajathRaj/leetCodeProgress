@@ -7,12 +7,8 @@ class Solution {
         }
         return count;
     }
-    static boolean isEven(int num){
-        int digits = 0;
-        while (num > 0){
-            digits++;
-            num /= 10;
-        }
+    boolean isEven(int num){
+        int digits = (int)(Math.log10(num))+1;
         return (digits % 2 == 0);
     }
 }

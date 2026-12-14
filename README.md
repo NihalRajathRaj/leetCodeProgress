@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1470-shuffle-the-array](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/1470-shuffle-the-array) |
 | [1672-richest-customer-wealth](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/1672-richest-customer-wealth) |
 | [1929-concatenation-of-array](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/1929-concatenation-of-array) |
+| [2951-find-the-peaks](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/2951-find-the-peaks) |
 ## String
 |  |
 | ------- |
@@ -289,4 +290,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1672-richest-customer-wealth](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/1672-richest-customer-wealth) |
+## Enumeration
+|  |
+| ------- |
+| [2951-find-the-peaks](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/2951-find-the-peaks) |
 <!---LeetCode Topics End-->

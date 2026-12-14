@@ -1,10 +1,8 @@
 class Solution {
     public int[] searchRange(int[] nums, int target) {
-        int[] result = {-1, -1};
-        int start = search(nums, target, true);
-        int end = search(nums, target, false);
-        result[0] = start;
-        result[1] = end;
+        int[] result = {-1, -1}; 
+        result[0] = search(nums, target, true);
+        result[1] = search(nums, target, false);
         return result;
     }
     int search(int[] arr, int target, boolean findStartIndex){

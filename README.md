@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0744-find-smallest-letter-greater-than-target](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0877-stone-game](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/0877-stone-game) |
 | [0977-squares-of-a-sorted-array](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/0977-squares-of-a-sorted-array) |
+| [1095-find-in-mountain-array](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/1095-find-in-mountain-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1331-rank-transform-of-an-array](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/1331-rank-transform-of-an-array) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/1346-check-if-n-and-its-double-exist) |
@@ -103,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/0287-find-the-duplicate-number) |
 | [0374-guess-number-higher-or-lower](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/0374-guess-number-higher-or-lower) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/0744-find-smallest-letter-greater-than-target) |
+| [1095-find-in-mountain-array](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/1095-find-in-mountain-array) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/1346-check-if-n-and-its-double-exist) |
 ## Newton's Method
 |  |
@@ -223,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0278-first-bad-version](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/0374-guess-number-higher-or-lower) |
+| [1095-find-in-mountain-array](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/1095-find-in-mountain-array) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -297,4 +300,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2951-find-the-peaks](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/2951-find-the-peaks) |
+## Ternary Search
+|  |
+| ------- |
+| [1095-find-in-mountain-array](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/1095-find-in-mountain-array) |
 <!---LeetCode Topics End-->

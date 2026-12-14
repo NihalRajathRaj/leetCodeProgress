@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/0287-find-the-duplicate-number) |
 | [0485-max-consecutive-ones](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/0485-max-consecutive-ones) |
 | [0643-maximum-average-subarray-i](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/0643-maximum-average-subarray-i) |
+| [0744-find-smallest-letter-greater-than-target](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0877-stone-game](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/0877-stone-game) |
 | [0977-squares-of-a-sorted-array](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/0977-squares-of-a-sorted-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -95,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0278-first-bad-version](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/0287-find-the-duplicate-number) |
 | [0374-guess-number-higher-or-lower](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/0374-guess-number-higher-or-lower) |
+| [0744-find-smallest-letter-greater-than-target](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/1346-check-if-n-and-its-double-exist) |
 ## Newton's Method
 |  |

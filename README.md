@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2351-first-letter-to-appear-twice](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/2351-first-letter-to-appear-twice) |
 | [3884-first-matching-character-from-both-ends](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/3894-traffic-signal-color) |
 ## Trie
 |  |
 | ------- |
@@ -97,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2119-a-number-after-a-double-reversal](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/2119-a-number-after-a-double-reversal) |
 | [2396-strictly-palindromic-number](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/2396-strictly-palindromic-number) |
 | [3360-stone-removal-game](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/3360-stone-removal-game) |
+| [3894-traffic-signal-color](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
 | ------- |
@@ -124,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1929-concatenation-of-array](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/1929-concatenation-of-array) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [3360-stone-removal-game](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/3360-stone-removal-game) |
+| [3894-traffic-signal-color](https://github.com/NihalRajathRaj/leetCodeProgress/tree/master/3894-traffic-signal-color) |
 ## Linked List
 |  |
 | ------- |
